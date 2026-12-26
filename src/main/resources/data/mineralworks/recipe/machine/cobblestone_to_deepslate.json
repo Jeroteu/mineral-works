@@ -1,0 +1,18 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "minecraft:cobblestone",
+      "count": 4
+    },
+    {
+      "item": "minecraft:obsidian",
+      "count": 1
+    }
+  ],
+  "lava": 500,
+  "work": 3200,
+  "output": "minecraft:deepslate",
+  "count": 4
+}

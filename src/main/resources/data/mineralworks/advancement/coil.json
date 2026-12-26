@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:amplifier_coil"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.coil.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.coil.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:amplifier_coil"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:crystal"
+}

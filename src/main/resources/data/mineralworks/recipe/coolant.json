@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mineralworks:synthetic_bone"
+    },
+    {
+      "item": "mineralworks:synthetic_bone"
+    },
+    {
+      "item": "mineralworks:synthetic_bone"
+    },
+    {
+      "item": "mineralworks:synthetic_bone"
+    },
+    {
+      "item": "mineralworks:bone_char"
+    },
+    {
+      "item": "mineralworks:bone_char"
+    },
+    {
+      "item": "mineralworks:bone_char"
+    },
+    {
+      "item": "mineralworks:bone_char"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "result": {
+    "id": "mineralworks:coolant",
+    "count": 2
+  }
+}

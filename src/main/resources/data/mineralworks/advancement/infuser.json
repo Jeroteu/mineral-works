@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:glowstone_infuser"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.infuser.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.infuser.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:glowstone_infuser"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:synth"
+}

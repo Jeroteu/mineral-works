@@ -1,0 +1,6 @@
+{
+  "name": "Machines",
+  "description": "Every machine, what it needs and what it makes.",
+  "icon": "mineralworks:ore_roaster",
+  "sort_num": 1
+}

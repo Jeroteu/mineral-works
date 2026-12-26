@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget"
+    }
+  ],
+  "result": {
+    "id": "minecraft:netherite_scrap",
+    "count": 1
+  }
+}

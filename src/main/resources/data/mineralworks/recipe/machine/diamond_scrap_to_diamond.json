@@ -1,0 +1,14 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "diamond_compactor",
+  "inputs": [
+    {
+      "item": "mineralworks:diamond_scrap",
+      "count": 8
+    }
+  ],
+  "lava": 500,
+  "work": 3200,
+  "output": "minecraft:diamond",
+  "count": 1
+}

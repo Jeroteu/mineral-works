@@ -1,0 +1,26 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "lava": "minecraft:block/lava_still",
+    "particle": "minecraft:block/lava_still"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        8,
+        2
+      ],
+      "to": [
+        14,
+        8.01,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#lava"
+        }
+      }
+    }
+  ]
+}

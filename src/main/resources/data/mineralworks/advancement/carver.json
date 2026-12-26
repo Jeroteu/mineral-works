@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:bone_carver"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.carver.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.carver.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:bone_carver"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:compactor"
+}

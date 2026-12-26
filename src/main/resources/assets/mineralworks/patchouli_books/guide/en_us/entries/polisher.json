@@ -1,0 +1,12 @@
+{
+  "name": "Rose Quartz Polisher",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:rose_quartz_polisher",
+  "sort_num": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Polishes rose quartz. 4 SU per RPM, works at low speed.$(br2)Rose quartz: about 2.5 s at 64 RPM. Nether quartz + redstone dust also makes polished rose quartz."
+    }
+  ]
+}

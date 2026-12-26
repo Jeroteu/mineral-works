@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "mineralworks:diamond_compactor"
+    },
+    "D": {
+      "item": "mineralworks:deep_press"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "BPB",
+    "CND",
+    "BSB"
+  ],
+  "result": {
+    "id": "mineralworks:resonance_amplifier",
+    "count": 1
+  }
+}

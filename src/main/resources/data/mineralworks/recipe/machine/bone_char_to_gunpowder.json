@@ -1,0 +1,18 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "mineralworks:bone_char",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "count": 2
+    }
+  ],
+  "lava": 500,
+  "work": 6400,
+  "output": "minecraft:gunpowder",
+  "count": 2
+}

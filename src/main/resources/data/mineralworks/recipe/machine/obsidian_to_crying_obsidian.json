@@ -1,0 +1,19 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "deep_press",
+  "inputs": [
+    {
+      "item": "minecraft:obsidian",
+      "count": 1
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 4
+    }
+  ],
+  "lava": 1000,
+  "work": 12800,
+  "output": "minecraft:crying_obsidian",
+  "count": 1,
+  "boostable": false
+}

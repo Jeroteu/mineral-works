@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:heat_catalyst"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.catalyst.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.catalyst.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:heat_catalyst"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:netherite"
+}

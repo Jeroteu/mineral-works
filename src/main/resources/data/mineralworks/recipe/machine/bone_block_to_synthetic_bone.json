@@ -1,0 +1,13 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "bone_carver",
+  "inputs": [
+    {
+      "item": "minecraft:bone_block",
+      "count": 1
+    }
+  ],
+  "work": 800,
+  "output": "mineralworks:synthetic_bone",
+  "count": 2
+}

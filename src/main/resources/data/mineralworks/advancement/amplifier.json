@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:resonance_amplifier"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.amplifier.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.amplifier.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:resonance_amplifier"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:coil"
+}

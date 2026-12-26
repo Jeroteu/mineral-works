@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:deep_press"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.press.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.press.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:deep_press"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:nuggets"
+}

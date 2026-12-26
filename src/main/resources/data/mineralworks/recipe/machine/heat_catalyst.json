@@ -1,0 +1,23 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "deep_press",
+  "inputs": [
+    {
+      "item": "mineralworks:netherite_scrap_nugget",
+      "count": 1
+    },
+    {
+      "item": "mineralworks:diamond_scrap",
+      "count": 4
+    },
+    {
+      "item": "mineralworks:bone_char",
+      "count": 2
+    }
+  ],
+  "work": 28800,
+  "output": "mineralworks:heat_catalyst",
+  "count": 1,
+  "boostable": false,
+  "lava": 1000
+}

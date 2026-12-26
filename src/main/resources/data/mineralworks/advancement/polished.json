@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "create:polished_rose_quartz"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.polished.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.polished.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:polished_rose_quartz"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:root"
+}

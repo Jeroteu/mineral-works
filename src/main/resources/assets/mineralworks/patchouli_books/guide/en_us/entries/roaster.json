@@ -1,0 +1,16 @@
+{
+  "name": "Ore Roaster",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:ore_roaster",
+  "sort_num": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Minimum 128 RPM, 16 SU per RPM.$(br2)Gravel becomes tuff, cobblestone + obsidian becomes deepslate. Tuff + gunpowder roasts into raw copper nuggets, deepslate + gunpowder + bone char into raw zinc nuggets. Smelt the nuggets."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mob-free extras: 2 bone char + 2 bone meal make 2 gunpowder, and 4 sand + 2 bone char make 4 soul sand."
+    }
+  ]
+}

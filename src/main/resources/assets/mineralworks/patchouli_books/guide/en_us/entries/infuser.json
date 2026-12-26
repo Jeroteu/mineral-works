@@ -1,0 +1,12 @@
+{
+  "name": "Glowstone Infuser",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:glowstone_infuser",
+  "sort_num": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "1 redstone dust + 1 gold nugget + 125 mB lava makes 2 glowstone dust.$(br2)It feeds the Synthesizer's booster, so the loop closes."
+    }
+  ]
+}

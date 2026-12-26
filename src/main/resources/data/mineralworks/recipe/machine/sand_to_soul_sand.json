@@ -1,0 +1,19 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "minecraft:sand",
+      "count": 4
+    },
+    {
+      "item": "mineralworks:bone_char",
+      "count": 2
+    }
+  ],
+  "lava": 500,
+  "work": 3200,
+  "output": "minecraft:soul_sand",
+  "count": 4,
+  "boostable": false
+}

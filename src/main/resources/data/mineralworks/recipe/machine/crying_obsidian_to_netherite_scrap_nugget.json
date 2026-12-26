@@ -1,0 +1,32 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "deep_press",
+  "inputs": [
+    {
+      "item": "minecraft:crying_obsidian",
+      "count": 2
+    },
+    {
+      "item": "minecraft:soul_sand",
+      "count": 4
+    }
+  ],
+  "lava": 1000,
+  "work": 57600,
+  "output": "mineralworks:netherite_scrap_nugget",
+  "count": 0,
+  "bonus_chance": 0.05,
+  "bonus_count": 1,
+  "refunds": [
+    {
+      "item": "minecraft:crying_obsidian",
+      "count": 1
+    },
+    {
+      "item": "minecraft:soul_sand",
+      "count": 2
+    }
+  ],
+  "refund_chance": 0.25,
+  "boostable": false
+}

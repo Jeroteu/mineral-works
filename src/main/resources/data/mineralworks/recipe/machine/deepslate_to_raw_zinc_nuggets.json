@@ -1,0 +1,22 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "minecraft:deepslate",
+      "count": 6
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 1
+    },
+    {
+      "item": "mineralworks:bone_char",
+      "count": 1
+    }
+  ],
+  "lava": 750,
+  "work": 7200,
+  "output": "mineralworks:raw_zinc_nugget",
+  "count": 2
+}

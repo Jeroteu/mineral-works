@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mineralworks:block/yield_chamber/block"
+    }
+  }
+}

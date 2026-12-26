@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:netherite_scrap_nugget"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.netherite.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.netherite.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:netherite_scrap_nugget"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:carver"
+}

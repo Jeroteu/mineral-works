@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:yield_chamber"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.yield.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.yield.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:yield_chamber"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:catalyst"
+}

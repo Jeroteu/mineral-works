@@ -1,0 +1,12 @@
+{
+  "name": "Goggles and feeding",
+  "category": "mineralworks:basics",
+  "icon": "create:goggles",
+  "sort_num": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Look at a machine with Engineer's Goggles to see its status: working, too slow, needs lava, output full or waiting.$(br2)Items go in by belt, funnel, hopper, hand or thrown. Output comes out the same way, or by right-clicking with an empty hand."
+    }
+  ]
+}

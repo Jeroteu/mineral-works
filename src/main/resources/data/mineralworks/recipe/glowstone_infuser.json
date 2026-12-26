@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "H": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GHG",
+    " C "
+  ],
+  "result": {
+    "id": "mineralworks:glowstone_infuser",
+    "count": 1
+  }
+}

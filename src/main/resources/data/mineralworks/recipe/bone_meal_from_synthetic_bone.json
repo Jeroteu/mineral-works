@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mineralworks:synthetic_bone"
+    }
+  ],
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 1
+  }
+}

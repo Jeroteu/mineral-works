@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:rose_quartz_polisher"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.root.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.root.desc"
+    },
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/smooth_stone.png"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "mineralworks:gameplay/guide_book"
+    ],
+    "recipes": [
+      "mineralworks:guide_book"
+    ]
+  }
+}

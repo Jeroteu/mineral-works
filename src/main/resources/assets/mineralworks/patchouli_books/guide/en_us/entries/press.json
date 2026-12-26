@@ -1,0 +1,16 @@
+{
+  "name": "Deep Press",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:deep_press",
+  "sort_num": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Minimum 256 RPM, 32 SU per RPM.$(br2)2 bone char + 1 iron nugget make a diamond scrap. 1 obsidian + 4 glowstone dust make a crying obsidian."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "2 crying obsidian + 4 soul sand give a 5% chance of a netherite scrap nugget. With 25% chance some of the inputs come back. 9 nuggets craft into a netherite scrap."
+    }
+  ]
+}

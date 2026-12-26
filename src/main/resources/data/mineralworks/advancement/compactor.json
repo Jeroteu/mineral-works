@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:diamond_compactor"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.compactor.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.compactor.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:diamond_compactor"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:scrap"
+}

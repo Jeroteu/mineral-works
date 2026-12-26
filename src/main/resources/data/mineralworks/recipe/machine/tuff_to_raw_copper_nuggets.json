@@ -1,0 +1,18 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "minecraft:tuff",
+      "count": 6
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 1
+    }
+  ],
+  "lava": 500,
+  "work": 4800,
+  "output": "mineralworks:raw_copper_nugget",
+  "count": 3
+}

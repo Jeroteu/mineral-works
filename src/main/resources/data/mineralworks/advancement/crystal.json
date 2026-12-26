@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:resonance_crystal"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.crystal.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.crystal.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:resonance_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:netherite"
+}

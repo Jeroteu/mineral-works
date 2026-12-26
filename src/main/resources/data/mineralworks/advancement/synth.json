@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:redstone_synthesizer"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.synth.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.synth.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:redstone_synthesizer"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:polished"
+}

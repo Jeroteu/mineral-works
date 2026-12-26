@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "H": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "III",
+    "IHI",
+    " C "
+  ],
+  "result": {
+    "id": "mineralworks:redstone_synthesizer",
+    "count": 1
+  }
+}

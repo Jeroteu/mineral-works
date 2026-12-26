@@ -1,0 +1,12 @@
+{
+  "name": "Diamond Compactor",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:diamond_compactor",
+  "sort_num": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Minimum 128 RPM. 8 diamond scrap + 500 mB lava fuse into 1 diamond.$(br2)It also makes the Resonance Crystal from 16 diamond scrap and 2 netherite nuggets."
+    }
+  ]
+}

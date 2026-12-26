@@ -1,0 +1,16 @@
+{
+  "name": "Yield Chamber",
+  "category": "mineralworks:endgame",
+  "icon": "mineralworks:yield_chamber",
+  "sort_num": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place it next to a machine. While it has a Heat Catalyst, Coolant and lava it doubles that machine's output, but the machine still needs all its inputs.$(br2)Each boost uses 250 mB lava. A catalyst lasts 24 boosts, a coolant 12."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It does not boost the netherite, soul sand or crying obsidian recipes, nor the Crystal, Catalyst and Flux. It runs from 128 RPM and costs a lot of stress."
+    }
+  ]
+}

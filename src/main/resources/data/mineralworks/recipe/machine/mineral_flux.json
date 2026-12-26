@@ -1,0 +1,23 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "mineralworks:raw_copper_nugget",
+      "count": 4
+    },
+    {
+      "item": "mineralworks:raw_zinc_nugget",
+      "count": 4
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "count": 1
+    }
+  ],
+  "work": 9600,
+  "output": "mineralworks:mineral_flux",
+  "count": 2,
+  "boostable": false,
+  "lava": 750
+}

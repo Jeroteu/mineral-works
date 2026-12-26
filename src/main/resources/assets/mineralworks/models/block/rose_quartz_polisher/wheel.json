@@ -1,0 +1,78 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "casing": "create:block/andesite_casing",
+    "gear": "create:block/gearbox",
+    "rq_top": "create:block/palettes/rose_quartz_top",
+    "rq_side": "create:block/palettes/rose_quartz_side",
+    "particle": "create:block/andesite_casing"
+  },
+  "elements": [
+    {
+      "name": "disc",
+      "from": [
+        2,
+        6,
+        2
+      ],
+      "to": [
+        14,
+        8,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rq_side"
+        },
+        "east": {
+          "texture": "#rq_side"
+        },
+        "south": {
+          "texture": "#rq_side"
+        },
+        "west": {
+          "texture": "#rq_side"
+        },
+        "up": {
+          "texture": "#rq_top"
+        },
+        "down": {
+          "texture": "#rq_side"
+        }
+      }
+    },
+    {
+      "name": "spindle",
+      "from": [
+        6.5,
+        8,
+        6.5
+      ],
+      "to": [
+        9.5,
+        10,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gear"
+        },
+        "east": {
+          "texture": "#gear"
+        },
+        "south": {
+          "texture": "#gear"
+        },
+        "west": {
+          "texture": "#gear"
+        },
+        "up": {
+          "texture": "#gear"
+        },
+        "down": {
+          "texture": "#gear"
+        }
+      }
+    }
+  ]
+}

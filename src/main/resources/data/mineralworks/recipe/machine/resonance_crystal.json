@@ -1,0 +1,19 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "diamond_compactor",
+  "inputs": [
+    {
+      "item": "mineralworks:diamond_scrap",
+      "count": 16
+    },
+    {
+      "item": "mineralworks:netherite_scrap_nugget",
+      "count": 2
+    }
+  ],
+  "work": 12800,
+  "output": "mineralworks:resonance_crystal",
+  "count": 1,
+  "boostable": false,
+  "lava": 500
+}

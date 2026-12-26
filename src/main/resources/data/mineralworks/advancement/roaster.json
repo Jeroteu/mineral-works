@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:ore_roaster"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.roaster.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.roaster.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:ore_roaster"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:glowstone_infuser"
+}

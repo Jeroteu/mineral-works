@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "mineralworks:raw_copper_nugget"
+    },
+    "title": {
+      "translate": "advancement.mineralworks.nuggets.title"
+    },
+    "description": {
+      "translate": "advancement.mineralworks.nuggets.desc"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mineralworks:raw_copper_nugget"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "mineralworks:roaster"
+}

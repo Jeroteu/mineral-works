@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "mineralworks:diamond_compactor"
+    },
+    "D": {
+      "item": "mineralworks:deep_press"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "CSD",
+    " B "
+  ],
+  "result": {
+    "id": "mineralworks:yield_chamber",
+    "count": 1
+  }
+}

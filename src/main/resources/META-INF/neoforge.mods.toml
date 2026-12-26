@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "mineralworks"
+version = "1.0.0"
+displayName = "Create: Mineral Works"
+description = '''
+Create: Mineral Works adds machines that automate quartz, redstone, glowstone and ore production for Create:
+the Rose Quartz Polisher, Redstone Synthesizer, Glowstone Infuser, Ore Roaster and Deep Press.
+'''
+
+[[dependencies.mineralworks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mineralworks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mineralworks]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

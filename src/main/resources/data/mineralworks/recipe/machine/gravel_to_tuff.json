@@ -1,0 +1,14 @@
+{
+  "type": "mineralworks:machine",
+  "machine": "ore_roaster",
+  "inputs": [
+    {
+      "item": "minecraft:gravel",
+      "count": 4
+    }
+  ],
+  "lava": 250,
+  "work": 1600,
+  "output": "minecraft:tuff",
+  "count": 4
+}

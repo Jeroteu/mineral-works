@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "W": {
+      "item": "create:mechanical_saw"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "IWI",
+    " C "
+  ],
+  "result": {
+    "id": "mineralworks:bone_carver",
+    "count": 1
+  }
+}

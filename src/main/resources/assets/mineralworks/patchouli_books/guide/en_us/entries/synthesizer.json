@@ -1,0 +1,12 @@
+{
+  "name": "Redstone Synthesizer",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:redstone_synthesizer",
+  "sort_num": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "1 cobblestone + 1 iron nugget + 250 mB lava makes 4 redstone dust. No crops.$(br2)An optional glowstone dust raises the output to 6."
+    }
+  ]
+}

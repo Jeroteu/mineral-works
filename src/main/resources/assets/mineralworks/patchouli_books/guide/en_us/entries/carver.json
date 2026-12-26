@@ -1,0 +1,12 @@
+{
+  "name": "Bone Carver and bone char",
+  "category": "mineralworks:machines",
+  "icon": "mineralworks:bone_carver",
+  "sort_num": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Minimum 64 RPM, no lava. Carves a bone block into 2 synthetic bones, a mob-free bone source.$(br2)Heat bones in a mixer over a blaze burner to get bone char (a bone gives 2, a synthetic bone 1). Bone char burns like charcoal."
+    }
+  ]
+}

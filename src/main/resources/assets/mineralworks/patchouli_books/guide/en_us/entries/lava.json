@@ -1,0 +1,16 @@
+{
+  "name": "Lava and pipes",
+  "category": "mineralworks:basics",
+  "icon": "minecraft:lava_bucket",
+  "sort_num": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Machines take lava through Create fluid pipes, or from lava buckets (1000 mB, the empty bucket can be taken back).$(br2)Brass-age machines hold 8000 mB, so a pipe that is briefly empty will not stop them. The Synthesizer and Infuser hold 4000 mB."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No recipe uses more than 1000 mB per cycle."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Power and speed",
+  "category": "mineralworks:basics",
+  "icon": "create:shaft",
+  "sort_num": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every machine is powered from below by a shaft or cogwheel, like the Millstone.$(br2)Speed matters: the brass-age machines only run above a minimum RPM."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Work per tick is RPM / 16. A recipe with 4800 work takes 600 ticks (30 s) at 128 RPM."
+    }
+  ]
+}

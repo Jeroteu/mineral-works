@@ -7,8 +7,9 @@ modId = "mineralworks"
 version = "1.0.0"
 displayName = "Create: Mineral Works"
 description = '''
-Create: Mineral Works adds machines that automate quartz, redstone, glowstone and ore production for Create:
-the Rose Quartz Polisher, Redstone Synthesizer, Glowstone Infuser, Ore Roaster and Deep Press.
+Create: Mineral Works adds machines that automate quartz, redstone, glowstone, copper, zinc, diamond and a little netherite for Create:
+the Rose Quartz Polisher, Redstone Synthesizer, Glowstone Infuser, Ore Roaster, Deep Press, Diamond Compactor and Bone Carver,
+plus the endgame Yield Chamber and Resonance Amplifier.
 '''
 
 [[dependencies.mineralworks]]

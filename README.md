@@ -1,5 +1,8 @@
 # Create: Mineral Works (Minecraft 1.21.1, NeoForge, Create 6.0.x)
 
+> **About this project:** this is a Create mod extension. All of the code was written by AI (Claude, by Anthropic). Most of the ideas (machines, recipe chains, rules and endgame blocks) come from the project owner, Jeroteu. **It has not been tested in the game yet.** This note will change after testing.
+
+
 A Create add-on with seven machines: **Rose Quartz Polisher**, **Redstone Synthesizer**, **Glowstone Infuser**, **Ore Roaster**, **Deep Press**, **Diamond Compactor** and **Bone Carver**. Jar name: `mineralworks-1.0.0.jar`.
 
 ## Crafting the machine

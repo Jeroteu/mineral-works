@@ -18,6 +18,7 @@ repositories {
     maven { url = 'https://maven.ithundxr.dev/snapshots' } // Registrate
     maven { url = 'https://maven.blamejared.com' }          // JEI (recipe viewer support)
     maven { url = 'https://maven.terraformersmc.com/releases' } // EMI
+    maven { url = 'https://maven.shedaniel.me' }            // REI
 }
 
 neoForge {
@@ -51,4 +52,8 @@ dependencies {
     compileOnly("mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}")
     // EMI is only needed to compile the optional plugin in the emi folder
     compileOnly("dev.emi:emi-neoforge:${emi_version}+${minecraft_version}") { transitive = false }
+    // REI is only needed to compile the optional plugin in the rei folder
+    compileOnly("me.shedaniel:RoughlyEnoughItems-api-neoforge:${rei_version}") { transitive = false }
+    compileOnly("me.shedaniel:RoughlyEnoughItems-neoforge:${rei_version}") { transitive = false }
+    compileOnly("me.shedaniel.cloth:basic-math:0.6.1") { transitive = false }
 }

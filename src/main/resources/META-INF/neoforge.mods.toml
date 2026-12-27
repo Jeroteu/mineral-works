@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "mineralworks"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Create: Mineral Works"
 description = '''
 Create: Mineral Works adds machines that automate quartz, redstone, glowstone, copper, zinc, diamond and a little netherite for Create:

@@ -16,10 +16,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.10.2
-      - name: Probe maven listing
-        continue-on-error: true
-        run: |
-          for u in https://maven.terraformersmc.com/releases/dev/emi/emi-neoforge/maven-metadata.xml https://maven.terraformersmc.com/dev/emi/emi-neoforge/maven-metadata.xml https://maven.terraformersmc.com/releases/dev/emi/emi-neoforge/ ; do echo "== $u"; curl -sL -o out.txt -w "HTTP %{http_code}" $u; echo; grep -o '1\.1\.[0-9]*+1\.21\.1' out.txt | sort -u | tail -6; done
       - name: Build
         run: gradle build --no-daemon --console=plain 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
         shell: bash

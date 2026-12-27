@@ -143,7 +143,7 @@ The Roaster, Deep Press, Compactor and Carver read their recipes from JSON files
 (`data/mineralworks/recipe/machine/*.json`, type `mineralworks:machine`). Edit them, or add your own in a datapack or
 modpack, without touching any Java. Fields: `machine`, `inputs` (item + count), `lava`, `work`, `output`, `count`,
 and optionally `bonus_chance`, `bonus_count`, `refunds`, `refund_chance`. Work units per tick = RPM / 16.
-If JEI is installed, every machine shows its recipes there. EMI reads JEI plugins through its built-in compatibility layer (JEMI), or you can use the TooManyRecipeViewers mod, but both are imperfect and I could not test them; there is no native EMI/REI support.
+Recipe viewers: the four data-driven machines (Ore Roaster, Deep Press, Diamond Compactor, Bone Carver) have native plugins for **JEI**, **EMI** and **REI**, so their recipes, lava, time and chances show in whichever one is installed. None of them is required. The Polisher, Synthesizer and Infuser use fixed recipes and are explained in Ponder and the guide book instead. All three plugins compile, but none has been tried in the game yet.
 
 ## Goggles and feedback
 Look at a machine with Engineer's Goggles to see its status (working, too slow, needs lava, output full, waiting for

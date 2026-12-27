@@ -27,7 +27,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
 
 /**
- * Shows the machine recipes in JEI (EMI can read JEI plugins through its own compatibility layer, imperfectly). Only loaded when JEI is installed.
+ * Shows the machine recipes in JEI. EMI and REI have their own plugins in the emi and rei folders. Only loaded when JEI is installed.
  */
 @JeiPlugin
 public class MineralWorksJei implements IModPlugin {

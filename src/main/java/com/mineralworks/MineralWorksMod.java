@@ -172,6 +172,8 @@ public class MineralWorksMod {
 
 	// ---- endgame: Yield Chamber (output multiplier) and Resonance Amplifier (generator)
 
+	public static final DeferredItem<Item> PRODUCTION_PLANNER = ITEMS.registerItem("production_planner",
+		com.mineralworks.planner.PlannerItem::new, new Item.Properties().stacksTo(1));
 	public static final DeferredItem<Item> HEAT_CATALYST = ITEMS.registerSimpleItem("heat_catalyst");
 	public static final DeferredItem<Item> COOLANT = ITEMS.registerSimpleItem("coolant");
 	public static final DeferredItem<Item> RESONANCE_CRYSTAL = ITEMS.registerSimpleItem("resonance_crystal");
@@ -231,6 +233,7 @@ public class MineralWorksMod {
 				output.accept(DEEP_PRESS_ITEM.get());
 				output.accept(DIAMOND_COMPACTOR_ITEM.get());
 				output.accept(BONE_CARVER_ITEM.get());
+				output.accept(PRODUCTION_PLANNER.get());
 				output.accept(RAW_COPPER_NUGGET.get());
 				output.accept(RAW_ZINC_NUGGET.get());
 				output.accept(BONE_CHAR.get());

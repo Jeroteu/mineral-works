@@ -140,5 +140,7 @@
   "advancement.mineralworks.coil.title": "Wired Up",
   "advancement.mineralworks.coil.desc": "Craft an Amplifier Coil",
   "advancement.mineralworks.amplifier.title": "Power Multiplied",
-  "advancement.mineralworks.amplifier.desc": "Build a Resonance Amplifier"
+  "advancement.mineralworks.amplifier.desc": "Build a Resonance Amplifier",
+  "item.mineralworks.production_planner": "Production Planner",
+  "tooltip.mineralworks.item.production_planner": "Right-click: pick an item and a rate, see the machines and raw items per minute it needs (Mineral Works, furnace, crafting and Create-style recipes)."
 }

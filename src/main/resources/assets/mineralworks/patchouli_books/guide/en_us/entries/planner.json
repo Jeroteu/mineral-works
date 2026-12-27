@@ -1,0 +1,16 @@
+{
+  "name": "Production Planner",
+  "category": "mineralworks:basics",
+  "icon": "mineralworks:production_planner",
+  "sort_num": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft it with a book, an electron tube and a brass sheet, then right-click.$(br2)Search an item, type how many per minute you want, and it lists the machines and the raw items per minute. Tap the RPM button to change the speed and the # button to pick another recipe for the target."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mineral Works times are exact. Create-style and furnace times are estimates, hand crafting is instant, and only lava is counted as a fluid. Items in the tag mineralworks:planner_raw are treated as raw."
+    }
+  ]
+}

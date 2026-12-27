@@ -212,3 +212,9 @@ Run `python3 tools/audit_progression.py`. It lists each machine-recipe input and
 
 ## In-game guidebook (optional)
 If the Patchouli mod is installed, craft a **Mineral Works Guide** with 1 book + 1 polished rose quartz (shapeless). It covers power, lava, goggles, every machine and the endgame. You also receive the book automatically with your first Mineral Works advancement (the root "Mineral Works" one, which triggers right after you join a world) and the recipe is unlocked in the recipe book. Without Patchouli nothing happens: the recipe and book files are ignored. The Ponder scenes (hold W on an item) remain the main tutorial.
+
+## Production Planner (like Satisfactory's calculators)
+Craft it with a book, an electron tube and a brass sheet, then right-click. Search an item, enter how many per minute you want, and it shows the machines needed and the raw items per minute (plus lava). Buttons: RPM (64/128/256/512) and `#` (try another recipe for the target).
+- Covers Mineral Works machines (exact times), furnace and blast furnace recipes, hand crafting (instant) and every Create-style processing recipe, including add-ons that build on Create's recipe class. Create machine times are estimates because they depend on speed.
+- Items in the item tag `mineralworks:planner_raw` count as raw materials; a datapack can add more.
+- Not covered: fluids other than lava, Yield Chamber boosts, mod machines that use their own recipe classes.

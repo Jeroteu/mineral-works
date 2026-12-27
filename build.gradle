@@ -19,6 +19,7 @@ repositories {
     maven { url = 'https://maven.blamejared.com' }          // JEI (recipe viewer support)
     maven { url = 'https://maven.terraformersmc.com/releases' } // EMI
     maven { url = 'https://maven.shedaniel.me' }            // REI
+    maven { url = 'https://maven.architectury.dev' }        // REI needs its classes to compile
 }
 
 neoForge {
@@ -56,4 +57,5 @@ dependencies {
     compileOnly("me.shedaniel:RoughlyEnoughItems-api-neoforge:${rei_version}") { transitive = false }
     compileOnly("me.shedaniel:RoughlyEnoughItems-neoforge:${rei_version}") { transitive = false }
     compileOnly("me.shedaniel.cloth:basic-math:0.6.1") { transitive = false }
+    compileOnly("dev.architectury:architectury-neoforge:13.0.8") { transitive = false }
 }

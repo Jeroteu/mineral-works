@@ -19,7 +19,7 @@ jobs:
       - name: Probe maven listing
         continue-on-error: true
         run: |
-          curl -s https://maven.createmod.net/com/simibubi/create/create-1.21.1/6.0.11-346/ | grep -o 'href="[^"]*"' | head -20
+          for u in https://maven.terraformersmc.com/dev/emi/emi-neoforge/maven-metadata.xml https://maven.shedaniel.me/me/shedaniel/RoughlyEnoughItems-neoforge/maven-metadata.xml https://maven.shedaniel.me/me/shedaniel/RoughlyEnoughItems-api-neoforge/maven-metadata.xml; do echo "== $u"; curl -s $u | grep -o '<version>[^<]*' | tail -8; done
       - name: Build
         run: gradle build --no-daemon --console=plain 2>&1 | tee build.log; exit ${PIPESTATUS[0]}
         shell: bash

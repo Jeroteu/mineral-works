@@ -73,12 +73,12 @@ jobs:
 ### Step 6: download your mod
 1. Click the finished (green) run.
 2. Scroll to **Artifacts** at the bottom and click **mineralworks-jar**. A zip downloads.
-3. Unzip it. Inside is `mineralworks-1.0.0.jar`. **That file is your mod.**
+3. Unzip it. Inside is `mineralworks-1.1.0.jar`. **That file is your mod.**
 
 ### Step 7: put it in your game
 1. Open your Minecraft folder (in the launcher: your profile, then **Open folder**).
 2. Open the `mods` folder (make it if it isn't there). Create's jar should already be in it.
-3. Put `mineralworks-1.0.0.jar` in the same `mods` folder.
+3. Put `mineralworks-1.1.0.jar` in the same `mods` folder.
 4. Start the game. In **Mods** you should see "Create: Mineral Works".
 5. Find the machines in the creative tab **Create: Mineral Works**.
 
@@ -90,7 +90,7 @@ jobs:
 2. Install **Gradle** (version 8.10 or newer): from gradle.org/install (or `winget install Gradle.Gradle` on Windows).
 3. Open a terminal inside this folder (on Windows: click the folder's address bar, type `cmd`, press Enter).
 4. Type `gradle build` and press Enter. The first run downloads a lot and can take 5 to 15 minutes.
-5. Your mod is `build/libs/mineralworks-1.0.0.jar`. Put it in your `mods` folder as in Step 7 above.
+5. Your mod is `build/libs/mineralworks-1.1.0.jar`. Put it in your `mods` folder as in Step 7 above.
 
 ---
 
@@ -133,5 +133,8 @@ Stop at the first one that fails and tell me which number it was, plus anything 
 8. Put a Resonance Amplifier on a network with a generator, add crystal, flux and lava: goggles should show a bonus.
 9. If Patchouli is installed, craft the guide book (book + polished rose quartz).
 10. Check the advancements screen for a "Mineral Works" tab.
+
+11. Craft the Production Planner (book + electron tube + brass sheet), right-click it, search Diamond and check that the machines and raw items per minute look sensible.
+12. If EMI or REI is installed, open it and look up a Deep Press recipe: the Mineral Works category should show the inputs, lava and time.
 
 When the build fails, the GitHub run also saves a file called `build-log`. Download it and paste the first lines that say "error".

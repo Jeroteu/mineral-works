@@ -28,7 +28,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 /** The Redstone Synthesizer: rotation from below, cobblestone + iron nugget + lava in, redstone dust out. */
 public class SynthesizerBlock extends KineticBlock implements IBE<SynthesizerBlockEntity>, ICogWheel {
 
-	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 10, 16);
+	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 14, 16);
 
 	public SynthesizerBlock(Properties properties) {
 		super(properties);

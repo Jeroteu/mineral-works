@@ -2,9 +2,13 @@
   "parent": "block/block",
   "textures": {
     "casing": "create:block/brass_casing",
-    "gear": "create:block/gearbox",
-    "w": "minecraft:block/raw_copper_block",
-    "particle": "create:block/brass_casing"
+    "sock": "create:block/gearbox_top",
+    "axis": "create:block/axis",
+    "axis_top": "create:block/axis_top",
+    "particle": "create:block/brass_casing",
+    "cu": "minecraft:block/raw_copper_block",
+    "ci": "minecraft:block/blast_furnace_top",
+    "gear": "create:block/gearbox"
   },
   "elements": [
     {
@@ -16,6 +20,38 @@
       "to": [
         16,
         6,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        11
+      ],
+      "to": [
+        16,
+        6,
         16
       ],
       "faces": {
@@ -32,10 +68,138 @@
           "texture": "#casing"
         },
         "up": {
-          "texture": "#gear"
+          "texture": "#casing"
         },
         "down": {
           "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        5,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        2,
+        5
+      ],
+      "to": [
+        11,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sock"
+        },
+        "east": {
+          "texture": "#sock"
+        },
+        "south": {
+          "texture": "#sock"
+        },
+        "west": {
+          "texture": "#sock"
+        },
+        "up": {
+          "texture": "#sock"
+        },
+        "down": {
+          "texture": "#sock"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#axis"
+        },
+        "east": {
+          "texture": "#axis"
+        },
+        "south": {
+          "texture": "#axis"
+        },
+        "west": {
+          "texture": "#axis"
+        },
+        "up": {
+          "texture": "#axis_top"
+        },
+        "down": {
+          "texture": "#axis_top"
         }
       }
     },
@@ -169,65 +333,129 @@
     },
     {
       "from": [
-        2,
-        6,
-        2
+        10,
+        10,
+        10
       ],
       "to": [
+        15,
         14,
-        8,
-        14
+        15
       ],
       "faces": {
         "north": {
-          "texture": "#w"
+          "texture": "#cu"
         },
         "east": {
-          "texture": "#w"
+          "texture": "#cu"
         },
         "south": {
-          "texture": "#w"
+          "texture": "#cu"
         },
         "west": {
-          "texture": "#w"
+          "texture": "#cu"
         },
         "up": {
-          "texture": "#w"
+          "texture": "#cu"
         },
         "down": {
-          "texture": "#w"
+          "texture": "#cu"
         }
       }
     },
     {
       "from": [
-        6.5,
-        8,
-        6.5
+        9.5,
+        13,
+        9.5
       ],
       "to": [
-        9.5,
-        10,
-        9.5
+        15.5,
+        14,
+        15.5
       ],
       "faces": {
         "north": {
-          "texture": "#gear"
+          "texture": "#ci"
         },
         "east": {
-          "texture": "#gear"
+          "texture": "#ci"
         },
         "south": {
-          "texture": "#gear"
+          "texture": "#ci"
         },
         "west": {
-          "texture": "#gear"
+          "texture": "#ci"
         },
         "up": {
-          "texture": "#gear"
+          "texture": "#ci"
         },
         "down": {
-          "texture": "#gear"
+          "texture": "#ci"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        10,
+        1
+      ],
+      "to": [
+        5,
+        11,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cu"
+        },
+        "east": {
+          "texture": "#cu"
+        },
+        "south": {
+          "texture": "#cu"
+        },
+        "west": {
+          "texture": "#cu"
+        },
+        "up": {
+          "texture": "#cu"
+        },
+        "down": {
+          "texture": "#cu"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        10,
+        1
+      ],
+      "to": [
+        15,
+        11,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cu"
+        },
+        "east": {
+          "texture": "#cu"
+        },
+        "south": {
+          "texture": "#cu"
+        },
+        "west": {
+          "texture": "#cu"
+        },
+        "up": {
+          "texture": "#cu"
+        },
+        "down": {
+          "texture": "#cu"
         }
       }
     }

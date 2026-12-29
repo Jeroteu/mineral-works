@@ -37,7 +37,7 @@ import net.neoforged.neoforge.items.ItemStackHandler;
 public abstract class OreMachineBlock<T extends OreMachineBlockEntity> extends KineticBlock
 	implements IBE<T>, ICogWheel {
 
-	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 10, 16);
+	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 14, 16);
 
 	protected OreMachineBlock(Properties properties) {
 		super(properties);

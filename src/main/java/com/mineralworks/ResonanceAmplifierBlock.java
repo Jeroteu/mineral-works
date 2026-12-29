@@ -32,7 +32,7 @@ import net.neoforged.neoforge.items.ItemHandlerHelper;
 /** The Resonance Amplifier block: it connects to the kinetic network with a shaft at its bottom, like the machines. */
 public class ResonanceAmplifierBlock extends KineticBlock implements IBE<ResonanceAmplifierBlockEntity> {
 
-	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 10, 16);
+	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 14, 16);
 
 	public ResonanceAmplifierBlock(Properties properties) {
 		super(properties);

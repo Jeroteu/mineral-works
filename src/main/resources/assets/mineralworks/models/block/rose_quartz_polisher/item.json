@@ -2,18 +2,52 @@
   "parent": "block/block",
   "textures": {
     "casing": "create:block/andesite_casing",
-    "gear": "create:block/gearbox",
-    "rq_top": "create:block/palettes/rose_quartz_top",
-    "rq_side": "create:block/palettes/rose_quartz_side",
-    "particle": "create:block/andesite_casing"
+    "sock": "create:block/gearbox_top",
+    "axis": "create:block/axis",
+    "axis_top": "create:block/axis_top",
+    "particle": "create:block/andesite_casing",
+    "rqs": "create:block/palettes/rose_quartz_side",
+    "rqt": "create:block/palettes/rose_quartz_top",
+    "gear": "create:block/gearbox"
   },
   "elements": [
     {
-      "name": "base",
       "from": [
         0,
         0,
         0
+      ],
+      "to": [
+        16,
+        6,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        11
       ],
       "to": [
         16,
@@ -34,7 +68,7 @@
           "texture": "#casing"
         },
         "up": {
-          "texture": "#gear"
+          "texture": "#casing"
         },
         "down": {
           "texture": "#casing"
@@ -42,7 +76,134 @@
       }
     },
     {
-      "name": "wall_n",
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        5,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        2,
+        5
+      ],
+      "to": [
+        11,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sock"
+        },
+        "east": {
+          "texture": "#sock"
+        },
+        "south": {
+          "texture": "#sock"
+        },
+        "west": {
+          "texture": "#sock"
+        },
+        "up": {
+          "texture": "#sock"
+        },
+        "down": {
+          "texture": "#sock"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#axis"
+        },
+        "east": {
+          "texture": "#axis"
+        },
+        "south": {
+          "texture": "#axis"
+        },
+        "west": {
+          "texture": "#axis"
+        },
+        "up": {
+          "texture": "#axis_top"
+        },
+        "down": {
+          "texture": "#axis_top"
+        }
+      }
+    },
+    {
       "from": [
         0,
         6,
@@ -75,7 +236,6 @@
       }
     },
     {
-      "name": "wall_s",
       "from": [
         0,
         6,
@@ -108,7 +268,6 @@
       }
     },
     {
-      "name": "wall_w",
       "from": [
         0,
         6,
@@ -141,7 +300,6 @@
       }
     },
     {
-      "name": "wall_e",
       "from": [
         14,
         6,
@@ -174,68 +332,98 @@
       }
     },
     {
-      "name": "disc",
       "from": [
-        2,
-        6,
-        2
+        0,
+        10,
+        5
       ],
       "to": [
-        14,
-        8,
-        14
+        2,
+        13,
+        11
       ],
       "faces": {
         "north": {
-          "texture": "#rq_side"
+          "texture": "#casing"
         },
         "east": {
-          "texture": "#rq_side"
+          "texture": "#casing"
         },
         "south": {
-          "texture": "#rq_side"
+          "texture": "#casing"
         },
         "west": {
-          "texture": "#rq_side"
+          "texture": "#casing"
         },
         "up": {
-          "texture": "#rq_top"
+          "texture": "#casing"
         },
         "down": {
-          "texture": "#rq_side"
+          "texture": "#casing"
         }
       }
     },
     {
-      "name": "spindle",
       "from": [
-        6.5,
-        8,
+        14,
+        10,
+        5
+      ],
+      "to": [
+        16,
+        13,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        11,
         6.5
       ],
       "to": [
-        9.5,
-        10,
+        14,
+        12.5,
         9.5
       ],
       "faces": {
         "north": {
-          "texture": "#gear"
+          "texture": "#rqs"
         },
         "east": {
-          "texture": "#gear"
+          "texture": "#rqs"
         },
         "south": {
-          "texture": "#gear"
+          "texture": "#rqs"
         },
         "west": {
-          "texture": "#gear"
+          "texture": "#rqs"
         },
         "up": {
-          "texture": "#gear"
+          "texture": "#rqt"
         },
         "down": {
-          "texture": "#gear"
+          "texture": "#rqs"
         }
       }
     }

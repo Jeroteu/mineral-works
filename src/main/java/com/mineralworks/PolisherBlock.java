@@ -33,7 +33,7 @@ import net.neoforged.neoforge.items.ItemStackHandler;
  */
 public class PolisherBlock extends KineticBlock implements IBE<PolisherBlockEntity>, ICogWheel {
 
-	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 14, 16);
+	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 16, 16);
 
 	public PolisherBlock(Properties properties) {
 		super(properties);

@@ -28,7 +28,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 /** The Glowstone Infuser: rotation from below, redstone + gold nugget + lava in, glowstone dust out. */
 public class InfuserBlock extends KineticBlock implements IBE<InfuserBlockEntity>, ICogWheel {
 
-	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 14, 16);
+	private static final VoxelShape SHAPE = Block.box(0, 0, 0, 16, 16, 16);
 
 	public InfuserBlock(Properties properties) {
 		super(properties);

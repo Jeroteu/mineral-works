@@ -221,6 +221,26 @@ public class MineralWorksMod {
 	public static final DeferredItem<net.minecraft.world.item.BlockItem> AMPLIFIER_COIL_ITEM =
 		ITEMS.registerSimpleBlockItem(AMPLIFIER_COIL);
 
+	/** The head (top half) of each machine, keyed by machine id. */
+	public static final java.util.Map<String, DeferredBlock<MachineHeadBlock>> HEADS = new java.util.LinkedHashMap<>();
+	public static final java.util.Map<String, DeferredItem<net.minecraft.world.item.BlockItem>> HEAD_ITEMS =
+		new java.util.LinkedHashMap<>();
+
+	static {
+		for (String machine : new String[] { "rose_quartz_polisher", "redstone_synthesizer", "glowstone_infuser",
+			"ore_roaster", "deep_press", "diamond_compactor", "bone_carver", "yield_chamber", "resonance_amplifier" }) {
+			DeferredBlock<MachineHeadBlock> head = BLOCKS.registerBlock(machine + "_head",
+				props -> new MachineHeadBlock(props, machine), BlockBehaviour.Properties.of()
+					.mapColor(MapColor.METAL)
+					.strength(2.0f, 6.0f)
+					.sound(SoundType.STONE)
+					.requiresCorrectToolForDrops()
+					.noOcclusion());
+			HEADS.put(machine, head);
+			HEAD_ITEMS.put(machine, ITEMS.registerSimpleBlockItem(head));
+		}
+	}
+
 	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main",
 		() -> CreativeModeTab.builder()
 			.title(Component.translatable("itemGroup." + ID))
@@ -233,6 +253,7 @@ public class MineralWorksMod {
 				output.accept(DEEP_PRESS_ITEM.get());
 				output.accept(DIAMOND_COMPACTOR_ITEM.get());
 				output.accept(BONE_CARVER_ITEM.get());
+				HEAD_ITEMS.values().forEach(item -> output.accept(item.get()));
 				output.accept(PRODUCTION_PLANNER.get());
 				output.accept(RAW_COPPER_NUGGET.get());
 				output.accept(RAW_ZINC_NUGGET.get());

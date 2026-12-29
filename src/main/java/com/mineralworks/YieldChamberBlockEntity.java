@@ -71,7 +71,7 @@ public class YieldChamberBlockEntity extends OreMachineBlockEntity {
 	 * case nothing at all is used up).
 	 */
 	public int tryBoost() {
-		if (level == null || level.isClientSide || !ready())
+		if (level == null || level.isClientSide || !hasHead() || !ready())
 			return 1;
 		if (catalystCharges <= 0) {
 			consume(MineralWorksMod.HEAT_CATALYST.get(), 1);
@@ -91,6 +91,8 @@ public class YieldChamberBlockEntity extends OreMachineBlockEntity {
 
 	@Override
 	public Status status() {
+		if (!hasHead())
+			return Status.NO_HEAD;
 		if (Math.abs(getSpeed()) < MIN_SPEED)
 			return Status.TOO_SLOW;
 		if (tank.getFluidAmount() < LAVA_PER_BOOST)

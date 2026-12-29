@@ -173,7 +173,7 @@ public abstract class OreMachineBlockEntity extends KineticBlockEntity implement
 
 	public enum Status {
 		WORKING(ChatFormatting.GREEN), TOO_SLOW(ChatFormatting.RED), NO_LAVA(ChatFormatting.GOLD),
-		OUTPUT_FULL(ChatFormatting.GOLD), WAITING(ChatFormatting.GRAY);
+		OUTPUT_FULL(ChatFormatting.GOLD), WAITING(ChatFormatting.GRAY), NO_HEAD(ChatFormatting.GOLD);
 
 		public final ChatFormatting color;
 
@@ -183,7 +183,14 @@ public abstract class OreMachineBlockEntity extends KineticBlockEntity implement
 	}
 
 	/** What the machine is doing right now, also used for the goggle overlay and the "too slow" smoke. */
+	/** The machine only works with its head block placed on top. */
+	protected boolean hasHead() {
+		return MachineHeadBlock.present(level, worldPosition, machineId());
+	}
+
 	public Status status() {
+		if (!hasHead())
+			return Status.NO_HEAD;
 		boolean slow = Math.abs(getSpeed()) < minSpeed();
 		if (timer >= 0)
 			return slow ? Status.TOO_SLOW : Status.WORKING;
@@ -269,6 +276,9 @@ public abstract class OreMachineBlockEntity extends KineticBlockEntity implement
 				sendData();
 			}
 		}
+
+		if (!hasHead())
+			return;
 
 		// Too slow: the machine pauses (and smokes, so you can see something is wrong)
 		if (Math.abs(getSpeed()) < minSpeed()) {

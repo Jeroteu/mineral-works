@@ -147,7 +147,7 @@ public class SynthesizerBlockEntity extends KineticBlockEntity implements Animat
 			}
 		}
 
-		if (getSpeed() == 0)
+		if (getSpeed() == 0 || !MachineHeadBlock.present(level, worldPosition, "redstone_synthesizer"))
 			return;
 
 		if (timer < 0) {

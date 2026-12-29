@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mineralworks:block/redstone_synthesizer/head_block"
+    }
+  }
+}

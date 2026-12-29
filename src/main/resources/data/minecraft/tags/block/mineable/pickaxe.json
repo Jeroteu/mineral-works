@@ -9,6 +9,15 @@
     "mineralworks:bone_carver",
     "mineralworks:yield_chamber",
     "mineralworks:resonance_amplifier",
-    "mineralworks:amplifier_coil"
+    "mineralworks:amplifier_coil",
+    "mineralworks:rose_quartz_polisher_head",
+    "mineralworks:redstone_synthesizer_head",
+    "mineralworks:glowstone_infuser_head",
+    "mineralworks:ore_roaster_head",
+    "mineralworks:deep_press_head",
+    "mineralworks:diamond_compactor_head",
+    "mineralworks:bone_carver_head",
+    "mineralworks:yield_chamber_head",
+    "mineralworks:resonance_amplifier_head"
   ]
 }

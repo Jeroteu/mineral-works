@@ -1,0 +1,143 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "casing": "create:block/andesite_casing",
+    "sock": "create:block/gearbox_top",
+    "band": "create:block/gearbox",
+    "axis": "create:block/axis",
+    "axis_top": "create:block/axis_top",
+    "particle": "create:block/andesite_casing",
+    "gear": "create:block/gearbox",
+    "ds": "minecraft:block/reinforced_deepslate_side"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        2,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ds"
+        },
+        "east": {
+          "texture": "#ds"
+        },
+        "south": {
+          "texture": "#ds"
+        },
+        "west": {
+          "texture": "#ds"
+        },
+        "up": {
+          "texture": "#ds"
+        },
+        "down": {
+          "texture": "#ds"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ds"
+        },
+        "east": {
+          "texture": "#ds"
+        },
+        "south": {
+          "texture": "#ds"
+        },
+        "west": {
+          "texture": "#ds"
+        },
+        "up": {
+          "texture": "#ds"
+        },
+        "down": {
+          "texture": "#ds"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        12
+      ],
+      "to": [
+        14,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ds"
+        },
+        "east": {
+          "texture": "#ds"
+        },
+        "south": {
+          "texture": "#ds"
+        },
+        "west": {
+          "texture": "#ds"
+        },
+        "up": {
+          "texture": "#ds"
+        },
+        "down": {
+          "texture": "#ds"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        1
+      ],
+      "to": [
+        14,
+        1,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    }
+  ]
+}

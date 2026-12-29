@@ -1,0 +1,104 @@
+{
+ "textures": {
+  "t": "minecraft:block/redstone_block",
+  "particle": "minecraft:block/redstone_block"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    18,
+    6
+   ],
+   "to": [
+    10,
+    22,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    19,
+    7
+   ],
+   "to": [
+    6,
+    21,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    19,
+    7
+   ],
+   "to": [
+    12,
+    21,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

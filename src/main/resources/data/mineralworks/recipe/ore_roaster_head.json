@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create:brass_casing"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "minecraft:raw_copper_block"
+    }
+  ],
+  "result": {
+    "id": "mineralworks:ore_roaster_head",
+    "count": 1
+  }
+}

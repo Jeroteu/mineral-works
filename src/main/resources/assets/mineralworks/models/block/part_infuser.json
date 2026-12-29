@@ -1,0 +1,72 @@
+{
+ "textures": {
+  "t": "minecraft:block/glowstone",
+  "particle": "minecraft:block/glowstone"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    18,
+    6
+   ],
+   "to": [
+    10,
+    22,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    22,
+    7
+   ],
+   "to": [
+    9,
+    23,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

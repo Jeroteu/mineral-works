@@ -132,7 +132,7 @@ public class InfuserBlockEntity extends KineticBlockEntity implements AnimatedMa
 			}
 		}
 
-		if (getSpeed() == 0)
+		if (getSpeed() == 0 || !MachineHeadBlock.present(level, worldPosition, "glowstone_infuser"))
 			return;
 
 		if (timer < 0) {

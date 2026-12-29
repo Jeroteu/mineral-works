@@ -1,0 +1,72 @@
+{
+ "textures": {
+  "t": "create:block/polished_rose_quartz",
+  "particle": "create:block/polished_rose_quartz"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    18,
+    4
+   ],
+   "to": [
+    12,
+    19,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    19,
+    7
+   ],
+   "to": [
+    9,
+    21,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#t"
+    },
+    "east": {
+     "texture": "#t"
+    },
+    "south": {
+     "texture": "#t"
+    },
+    "west": {
+     "texture": "#t"
+    },
+    "up": {
+     "texture": "#t"
+    },
+    "down": {
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

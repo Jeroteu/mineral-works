@@ -1,0 +1,112 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "casing": "create:block/andesite_casing",
+    "sock": "create:block/gearbox_top",
+    "band": "create:block/gearbox",
+    "axis": "create:block/axis",
+    "axis_top": "create:block/axis_top",
+    "particle": "create:block/andesite_casing",
+    "gear": "create:block/gearbox",
+    "rqs": "create:block/palettes/rose_quartz_side",
+    "rqt": "create:block/palettes/rose_quartz_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#casing"
+        },
+        "east": {
+          "texture": "#casing"
+        },
+        "south": {
+          "texture": "#casing"
+        },
+        "west": {
+          "texture": "#casing"
+        },
+        "up": {
+          "texture": "#casing"
+        },
+        "down": {
+          "texture": "#casing"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        2,
+        3
+      ],
+      "to": [
+        13,
+        4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rqs"
+        },
+        "east": {
+          "texture": "#rqs"
+        },
+        "south": {
+          "texture": "#rqs"
+        },
+        "west": {
+          "texture": "#rqs"
+        },
+        "up": {
+          "texture": "#rqt"
+        },
+        "down": {
+          "texture": "#rqs"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        4,
+        6.5
+      ],
+      "to": [
+        9.5,
+        6,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#axis"
+        },
+        "east": {
+          "texture": "#axis"
+        },
+        "south": {
+          "texture": "#axis"
+        },
+        "west": {
+          "texture": "#axis"
+        },
+        "up": {
+          "texture": "#axis_top"
+        },
+        "down": {
+          "texture": "#axis_top"
+        }
+      }
+    }
+  ]
+}

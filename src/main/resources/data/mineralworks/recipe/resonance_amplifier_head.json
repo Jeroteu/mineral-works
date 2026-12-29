@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mineralworks:diamond_compactor"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "minecraft:crying_obsidian"
+    }
+  ],
+  "result": {
+    "id": "mineralworks:resonance_amplifier_head",
+    "count": 1
+  }
+}

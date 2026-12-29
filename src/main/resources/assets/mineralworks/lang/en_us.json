@@ -146,5 +146,16 @@
   "emi.category.mineralworks.ore_roaster": "Ore Roaster",
   "emi.category.mineralworks.deep_press": "Deep Press",
   "emi.category.mineralworks.diamond_compactor": "Diamond Compactor",
-  "emi.category.mineralworks.bone_carver": "Bone Carver"
+  "emi.category.mineralworks.bone_carver": "Bone Carver",
+  "block.mineralworks.rose_quartz_polisher_head": "Rose Quartz Polisher Head",
+  "block.mineralworks.redstone_synthesizer_head": "Redstone Synthesizer Head",
+  "block.mineralworks.glowstone_infuser_head": "Glowstone Infuser Head",
+  "block.mineralworks.ore_roaster_head": "Ore Roaster Head",
+  "block.mineralworks.deep_press_head": "Deep Press Head",
+  "block.mineralworks.diamond_compactor_head": "Diamond Compactor Head",
+  "block.mineralworks.bone_carver_head": "Bone Carver Head",
+  "block.mineralworks.yield_chamber_head": "Yield Chamber Head",
+  "block.mineralworks.resonance_amplifier_head": "Resonance Amplifier Head",
+  "tooltip.mineralworks.head": "Place on top of a %s to make it work.",
+  "tooltip.mineralworks.status.no_head": "No head block on top"
 }

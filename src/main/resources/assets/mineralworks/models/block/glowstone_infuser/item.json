@@ -243,7 +243,7 @@
       ],
       "to": [
         3,
-        10,
+        16,
         3
       ],
       "faces": {
@@ -275,7 +275,7 @@
       ],
       "to": [
         16,
-        10,
+        16,
         3
       ],
       "faces": {
@@ -307,7 +307,7 @@
       ],
       "to": [
         3,
-        10,
+        16,
         16
       ],
       "faces": {
@@ -339,7 +339,7 @@
       ],
       "to": [
         16,
-        10,
+        16,
         16
       ],
       "faces": {
@@ -362,246 +362,6 @@
           "texture": "#casing"
         }
       }
-    },
-    {
-      "from": [
-        0,
-        10,
-        0
-      ],
-      "to": [
-        16,
-        12,
-        16
-      ],
-      "faces": {
-        "north": {
-          "texture": "#casing"
-        },
-        "east": {
-          "texture": "#casing"
-        },
-        "south": {
-          "texture": "#casing"
-        },
-        "west": {
-          "texture": "#casing"
-        },
-        "up": {
-          "texture": "#casing"
-        },
-        "down": {
-          "texture": "#casing"
-        }
-      }
-    },
-    {
-      "from": [
-        3,
-        12,
-        3
-      ],
-      "to": [
-        13,
-        15,
-        13
-      ],
-      "faces": {
-        "north": {
-          "texture": "#gs"
-        },
-        "east": {
-          "texture": "#gs"
-        },
-        "south": {
-          "texture": "#gs"
-        },
-        "west": {
-          "texture": "#gs"
-        },
-        "up": {
-          "texture": "#gs"
-        },
-        "down": {
-          "texture": "#gs"
-        }
-      }
-    },
-    {
-      "from": [
-        6,
-        15,
-        6
-      ],
-      "to": [
-        10,
-        16,
-        10
-      ],
-      "faces": {
-        "north": {
-          "texture": "#casing"
-        },
-        "east": {
-          "texture": "#casing"
-        },
-        "south": {
-          "texture": "#casing"
-        },
-        "west": {
-          "texture": "#casing"
-        },
-        "up": {
-          "texture": "#casing"
-        },
-        "down": {
-          "texture": "#casing"
-        }
-      }
-    },
-    {
-      "from": [
-        1,
-        12,
-        1
-      ],
-      "to": [
-        3,
-        13,
-        3
-      ],
-      "faces": {
-        "north": {
-          "texture": "#gs"
-        },
-        "east": {
-          "texture": "#gs"
-        },
-        "south": {
-          "texture": "#gs"
-        },
-        "west": {
-          "texture": "#gs"
-        },
-        "up": {
-          "texture": "#gs"
-        },
-        "down": {
-          "texture": "#gs"
-        }
-      }
-    },
-    {
-      "from": [
-        13,
-        12,
-        1
-      ],
-      "to": [
-        15,
-        13,
-        3
-      ],
-      "faces": {
-        "north": {
-          "texture": "#gs"
-        },
-        "east": {
-          "texture": "#gs"
-        },
-        "south": {
-          "texture": "#gs"
-        },
-        "west": {
-          "texture": "#gs"
-        },
-        "up": {
-          "texture": "#gs"
-        },
-        "down": {
-          "texture": "#gs"
-        }
-      }
-    },
-    {
-      "from": [
-        1,
-        12,
-        13
-      ],
-      "to": [
-        3,
-        13,
-        15
-      ],
-      "faces": {
-        "north": {
-          "texture": "#gs"
-        },
-        "east": {
-          "texture": "#gs"
-        },
-        "south": {
-          "texture": "#gs"
-        },
-        "west": {
-          "texture": "#gs"
-        },
-        "up": {
-          "texture": "#gs"
-        },
-        "down": {
-          "texture": "#gs"
-        }
-      }
-    },
-    {
-      "from": [
-        13,
-        12,
-        13
-      ],
-      "to": [
-        15,
-        13,
-        15
-      ],
-      "faces": {
-        "north": {
-          "texture": "#gs"
-        },
-        "east": {
-          "texture": "#gs"
-        },
-        "south": {
-          "texture": "#gs"
-        },
-        "west": {
-          "texture": "#gs"
-        },
-        "up": {
-          "texture": "#gs"
-        },
-        "down": {
-          "texture": "#gs"
-        }
-      }
     }
-  ],
-  "display": {
-    "gui": {
-      "rotation": [
-        30,
-        225,
-        0
-      ],
-      "scale": 0.62
-    },
-    "fixed": {
-      "scale": 0.5
-    },
-    "ground": {
-      "scale": 0.4
-    }
-  }
+  ]
 }

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mineralworks:diamond_compactor"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "result": {
+    "id": "mineralworks:yield_chamber_head",
+    "count": 1
+  }
+}

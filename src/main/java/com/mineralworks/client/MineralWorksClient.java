@@ -68,6 +68,18 @@ public class MineralWorksClient {
 	/** Piston head of the Deep Press and the Diamond Compactor, shown in its raised position. */
 	public static final PartialModel PISTON_HEAD = PartialModel.of(MineralWorksMod.asResource("block/piston_head"));
 
+	/** Moving parts that live in the head block above each machine. */
+	public static final PartialModel PART_POLISHER = part("polisher");
+	public static final PartialModel PART_SYNTH = part("synth");
+	public static final PartialModel PART_INFUSER = part("infuser");
+	public static final PartialModel PART_ROASTER = part("roaster");
+	public static final PartialModel PART_YIELD = part("yield");
+	public static final PartialModel PART_AMPLIFIER = part("amplifier");
+
+	private static PartialModel part(String name) {
+		return PartialModel.of(MineralWorksMod.asResource("block/part_" + name));
+	}
+
 	private static PartialModel wheel(String machine) {
 		return PartialModel.of(MineralWorksMod.asResource("block/" + machine + "/wheel"));
 	}
@@ -112,20 +124,20 @@ public class MineralWorksClient {
 
 	private static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
 		event.registerBlockEntityRenderer(MineralWorksMod.POLISHER_BE.get(),
-			ctx -> new BowlRenderer<PolisherBlockEntity>(ctx, WHEEL));
+			ctx -> new BowlRenderer<PolisherBlockEntity>(ctx, WHEEL, PART_POLISHER, 0));
 		event.registerBlockEntityRenderer(MineralWorksMod.SYNTHESIZER_BE.get(),
-			ctx -> new BowlRenderer<SynthesizerBlockEntity>(ctx, SYNTH_WHEEL));
+			ctx -> new BowlRenderer<SynthesizerBlockEntity>(ctx, SYNTH_WHEEL, PART_SYNTH, 1));
 		event.registerBlockEntityRenderer(MineralWorksMod.INFUSER_BE.get(),
-			ctx -> new BowlRenderer<InfuserBlockEntity>(ctx, INFUSER_WHEEL));
+			ctx -> new BowlRenderer<InfuserBlockEntity>(ctx, INFUSER_WHEEL, PART_INFUSER, 2));
 		event.registerBlockEntityRenderer(MineralWorksMod.ORE_ROASTER_BE.get(),
-			ctx -> new BowlRenderer<OreRoasterBlockEntity>(ctx, ROASTER_WHEEL));
+			ctx -> new BowlRenderer<OreRoasterBlockEntity>(ctx, ROASTER_WHEEL, PART_ROASTER, 3));
 		event.registerBlockEntityRenderer(MineralWorksMod.DEEP_PRESS_BE.get(), PressRenderer::new);
 		event.registerBlockEntityRenderer(MineralWorksMod.DIAMOND_COMPACTOR_BE.get(), CompactorRenderer::new);
 		event.registerBlockEntityRenderer(MineralWorksMod.BONE_CARVER_BE.get(), CarverRenderer::new);
 		event.registerBlockEntityRenderer(MineralWorksMod.YIELD_CHAMBER_BE.get(),
-			ctx -> new BowlRenderer<YieldChamberBlockEntity>(ctx, YIELD_WHEEL));
+			ctx -> new BowlRenderer<YieldChamberBlockEntity>(ctx, YIELD_WHEEL, PART_YIELD, 0));
 		event.registerBlockEntityRenderer(MineralWorksMod.RESONANCE_AMPLIFIER_BE.get(),
-			ctx -> new BowlRenderer<ResonanceAmplifierBlockEntity>(ctx, AMPLIFIER_WHEEL));
+			ctx -> new BowlRenderer<ResonanceAmplifierBlockEntity>(ctx, AMPLIFIER_WHEEL, PART_AMPLIFIER, 4));
 	}
 
 	// ------------------------------------------------------------------ shared drawing helpers
@@ -155,10 +167,20 @@ public class MineralWorksClient {
 		extends KineticBlockEntityRenderer<T> {
 
 		protected final PartialModel wheel;
+		/** Moving part in the head block (may be null) and how it moves: 0 spin, 1 bob, 2 bob+spin slow, 3 spin+bob, 4 counter-spin. */
+		private final PartialModel accent;
+		private final int motion;
 
 		public BowlRenderer(BlockEntityRendererProvider.Context context, PartialModel wheel) {
+			this(context, wheel, null, 0);
+		}
+
+		public BowlRenderer(BlockEntityRendererProvider.Context context, PartialModel wheel, PartialModel accent,
+			int motion) {
 			super(context);
 			this.wheel = wheel;
+			this.accent = accent;
+			this.motion = motion;
 		}
 
 		@Override
@@ -192,7 +214,25 @@ public class MineralWorksClient {
 				}
 			}
 
+			if (accent != null && Math.abs(be.getSpeed()) > 0)
+				drawAccent(be, partialTicks, ms, buffer);
+
 			renderExtras(be, partialTicks, ms, buffer, light, overlay);
+		}
+
+		private void drawAccent(T be, float partialTicks, PoseStack ms, MultiBufferSource buffer) {
+			float angle = getAngleForBe(be, be.getBlockPos(), net.minecraft.core.Direction.Axis.Y);
+			float time = (be.getLevel() == null ? 0 : be.getLevel().getGameTime()) + partialTicks;
+			float bob = motion == 0 || motion == 4 ? 0 : Mth.sin(time * 0.15f) * 1.5f / 16f;
+			if (motion == 4)
+				angle = -angle;
+			if (motion == 1 || motion == 2)
+				angle *= 0.3f;
+			CachedBuffers.partial(accent, be.getBlockState())
+				.translate(0, bob, 0)
+				.rotateCentered(angle, net.minecraft.core.Direction.UP)
+				.light(LightTexture.FULL_BRIGHT)
+				.renderInto(ms, buffer.getBuffer(RenderType.solid()));
 		}
 
 		protected boolean showBowlItem(T be, float partialTicks) {

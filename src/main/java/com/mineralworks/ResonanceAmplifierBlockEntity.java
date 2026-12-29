@@ -186,7 +186,7 @@ public class ResonanceAmplifierBlockEntity extends KineticBlockEntity implements
 		float capacity = 0;
 		boolean wanted = false;
 		int newRate = 1;
-		if (hasNetwork() && speed > 0) {
+		if (hasNetwork() && speed > 0 && MachineHeadBlock.present(level, worldPosition, "resonance_amplifier")) {
 			KineticNetwork network = getOrCreateNetwork();
 			capacity = sourceCapacity(network);
 			wanted = capacity > 0 && !outranked(network);

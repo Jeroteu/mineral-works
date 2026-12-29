@@ -244,7 +244,7 @@
       ],
       "to": [
         3,
-        10,
+        16,
         3
       ],
       "faces": {
@@ -276,7 +276,7 @@
       ],
       "to": [
         16,
-        10,
+        16,
         3
       ],
       "faces": {
@@ -308,7 +308,7 @@
       ],
       "to": [
         3,
-        10,
+        16,
         16
       ],
       "faces": {
@@ -340,7 +340,7 @@
       ],
       "to": [
         16,
-        10,
+        16,
         16
       ],
       "faces": {
@@ -361,102 +361,6 @@
         },
         "down": {
           "texture": "#casing"
-        }
-      }
-    },
-    {
-      "from": [
-        0,
-        10,
-        0
-      ],
-      "to": [
-        16,
-        12,
-        16
-      ],
-      "faces": {
-        "north": {
-          "texture": "#casing"
-        },
-        "east": {
-          "texture": "#casing"
-        },
-        "south": {
-          "texture": "#casing"
-        },
-        "west": {
-          "texture": "#casing"
-        },
-        "up": {
-          "texture": "#casing"
-        },
-        "down": {
-          "texture": "#casing"
-        }
-      }
-    },
-    {
-      "from": [
-        3,
-        12,
-        3
-      ],
-      "to": [
-        13,
-        14,
-        13
-      ],
-      "faces": {
-        "north": {
-          "texture": "#rqs"
-        },
-        "east": {
-          "texture": "#rqs"
-        },
-        "south": {
-          "texture": "#rqs"
-        },
-        "west": {
-          "texture": "#rqs"
-        },
-        "up": {
-          "texture": "#rqt"
-        },
-        "down": {
-          "texture": "#rqs"
-        }
-      }
-    },
-    {
-      "from": [
-        6.5,
-        14,
-        6.5
-      ],
-      "to": [
-        9.5,
-        16,
-        9.5
-      ],
-      "faces": {
-        "north": {
-          "texture": "#axis"
-        },
-        "east": {
-          "texture": "#axis"
-        },
-        "south": {
-          "texture": "#axis"
-        },
-        "west": {
-          "texture": "#axis"
-        },
-        "up": {
-          "texture": "#axis_top"
-        },
-        "down": {
-          "texture": "#axis_top"
         }
       }
     }

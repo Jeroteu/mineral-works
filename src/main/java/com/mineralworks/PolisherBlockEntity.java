@@ -142,7 +142,7 @@ public class PolisherBlockEntity extends KineticBlockEntity implements AnimatedM
 	public void tick() {
 		super.tick();
 
-		if (getSpeed() == 0)
+		if (getSpeed() == 0 || !MachineHeadBlock.present(level, worldPosition, "rose_quartz_polisher"))
 			return;
 
 		if (timer < 0) {
